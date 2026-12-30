@@ -3,3 +3,6 @@ data/store.json
 uploads/*
 !uploads/.gitkeep
 node_modules/
+
+.vercel
+.env*
